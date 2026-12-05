@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ćevabdžinica Joca Aki | Roštilj i dostava, Kragujevac</title>
+  <meta name="description" content="Joca Aki u Kragujevcu već 15 godina sprema roštilj, mix plateove, ribu i posnu trpezu. Poručite dostavu ili svratite u Ilindensku ulicu.">
+  <meta name="keywords" content="Joca Aki, ćevabdžinica Kragujevac, roštilj Kragujevac, dostava hrane Kragujevac, mix plate, Ilindenska, Erdoglija, Bagremar">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#C8102E">
+  <meta name="author" content="WebGlow Studio">
+  <link rel="canonical" href="https://webglowstudio.github.io/Jocaaki/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Joca Aki">
+  <meta property="og:title" content="Ćevabdžinica Joca Aki | Roštilj i dostava, Kragujevac">
+  <meta property="og:description" content="Joca Aki u Kragujevcu već 15 godina sprema roštilj, mix plateove, ribu i posnu trpezu. Poručite dostavu ili svratite u Ilindensku ulicu.">
+  <meta property="og:url" content="https://webglowstudio.github.io/Jocaaki/">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:image" content="https://webglowstudio.github.io/Jocaaki/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ilustrativna fotografija roštilja, predlog sajta za Joca Aki">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ćevabdžinica Joca Aki | Roštilj i dostava, Kragujevac">
+  <meta name="twitter:description" content="Joca Aki u Kragujevcu već 15 godina sprema roštilj, mix plateove, ribu i posnu trpezu.">
+  <meta name="twitter:image" content="https://webglowstudio.github.io/Jocaaki/img/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --red: #C8102E;
+      --red-deep: #8E0B20;
+      --red-hot: #E31B3C;
+      --white: #FFFFFF;
+      --paper: #F5F5F6;
+      --charcoal: #1C1614;
+      --charcoal-soft: #2A2320;
+      --smoke: #3F3835;
+      --muted: #6A6460;
+      --line: rgba(28, 22, 20, 0.12);
+      --line-strong: rgba(28, 22, 20, 0.22);
+      --metal: #9AA0A6;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "Jost", system-ui, sans-serif;
+      --demo: 34px;
+      --gutter: clamp(18px, 4.5vw, 64px);
+      --max: 1180px;
+      --header: 72px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: var(--sans);
+      font-weight: 400;
+      font-size: 17px;
+      line-height: 1.6;
+      color: var(--charcoal);
+      background: var(--white);
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; }
+    button { font: inherit; }
+    h1, h2, h3, h4, .logo-name, .page-title, .hero-title {
+      font-family: var(--serif);
+      font-style: normal;
+      font-synthesis: none;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--charcoal);
+    }
+
+    .skip {
+      position: absolute; left: -999px; top: 0;
+      background: var(--charcoal); color: var(--white);
+      padding: 8px 14px; z-index: 100;
+    }
+    .skip:focus { left: 12px; top: 8px; }
+
+    .demo-bar {
+      position: fixed; top: 0; left: 0; right: 0;
+      height: var(--demo);
+      z-index: 50;
+      display: flex; align-items: center; justify-content: center;
+      background: var(--charcoal); color: var(--white);
+      font-size: 0.75rem; letter-spacing: 0.06em; font-weight: 400;
+      text-align: center; padding: 0 12px;
+    }
+    .demo-bar a { color: #fff; text-decoration: none; border-bottom: 1px solid rgba(200, 16, 46, 0.85); }
+    .demo-bar a:hover { border-bottom-color: #fff; }
+
+    .wrap { width: min(100%, var(--max)); margin: 0 auto; padding: 0 var(--gutter); }
+
+    .site-header {
+      position: sticky; top: var(--demo);
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid transparent;
+      transition: border-color .3s ease, background .3s ease;
+    }
+    .site-header.is-scrolled { border-bottom-color: var(--line); }
+    .header-inner {
+      width: min(100%, var(--max));
+      margin: 0 auto;
+      padding: 0 var(--gutter);
+      min-height: var(--header);
+      display: flex; align-items: center; gap: 20px;
+    }
+    .logo {
+      display: flex; align-items: center; gap: 12px;
+      text-decoration: none; margin-right: auto; min-width: 0;
+    }
+    .logo svg { width: 44px; height: 44px; flex: 0 0 auto; }
+    .logo-text { display: flex; flex-direction: column; min-width: 0; }
+    .logo-name { font-size: 1.35rem; font-weight: 600; line-height: 1; color: var(--red); }
+    .logo-tag { font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin-top: 3px; }
+
+    .site-nav { display: flex; align-items: center; gap: 22px; }
+    .site-nav a {
+      text-decoration: none; font-size: 0.92rem; font-weight: 500;
+      color: var(--charcoal);
+    }
+    .site-nav a:hover { color: var(--red); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      text-decoration: none; border: none; cursor: pointer;
+      font-weight: 500; letter-spacing: 0.04em;
+      transition: background .25s ease, color .25s ease, transform .25s ease, border-color .25s ease;
+    }
+    .btn-red {
+      background: var(--red); color: var(--white);
+      padding: 0.72em 1.35em;
+      box-shadow: 0 8px 20px rgba(200, 16, 46, 0.22);
+    }
+    .btn-red:hover { background: var(--red-deep); transform: translateY(-1px); }
+    .btn-ghost {
+      background: transparent; color: var(--white);
+      border: 1px solid rgba(255,255,255,.45);
+      padding: 0.72em 1.35em;
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,.1); border-color: #fff; }
+    .btn-xl {
+      font-size: clamp(1.15rem, 3vw, 1.55rem);
+      padding: 0.95em 2.1em;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 600;
+      box-shadow: 0 14px 36px rgba(200, 16, 46, 0.32);
+    }
+
+    .nav-toggle {
+      display: none; width: 42px; height: 42px;
+      border: 1px solid var(--line); background: var(--white);
+      cursor: pointer; padding: 0;
+    }
+    .nav-toggle span {
+      display: block; width: 18px; height: 1.5px;
+      background: var(--charcoal); margin: 5px auto;
+      transition: transform .2s ease, opacity .2s ease;
+    }
+
+    .hero {
+      position: relative;
+      min-height: min(86vh, 820px);
+      display: grid; align-items: end;
+      color: var(--white);
+      overflow: hidden;
+    }
+    .hero-frame {
+      position: absolute; inset: 0;
+      overflow: hidden;
+      background: var(--charcoal);
+    }
+    .hero-frame img {
+      width: 100%; height: 100%;
+      object-fit: cover; object-position: center 38%;
+      transform: scale(1.04);
+    }
+    .hero-frame::after {
+      content: "";
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(180deg, rgba(28,22,20,.28) 0%, rgba(28,22,20,.45) 40%, rgba(28,22,20,.78) 100%),
+        linear-gradient(90deg, rgba(28,22,20,.35), transparent 55%);
+    }
+    .hero-content {
+      position: relative; z-index: 1;
+      width: min(100%, var(--max));
+      margin: 0 auto;
+      padding: 80px var(--gutter) 72px;
+    }
+    .eyebrow {
+      font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase;
+      font-weight: 500; color: var(--red); margin: 0 0 12px;
+    }
+    .hero .eyebrow { color: #fff; }
+    .hero-title {
+      font-size: clamp(2.6rem, 7vw, 5.4rem);
+      color: var(--white);
+      margin: 0 0 16px;
+      max-width: 14ch;
+    }
+    .hero-title::after {
+      content: "";
+      display: block;
+      width: 72px; height: 3px;
+      background: var(--red);
+      margin: 18px 0 0;
+    }
+    .hero-lead {
+      font-size: clamp(1.05rem, 2vw, 1.28rem);
+      font-weight: 300;
+      max-width: 36ch;
+      margin: 0 0 28px;
+      color: rgba(255,255,255,.88);
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .fine-hero {
+      margin: 22px 0 0;
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+      color: rgba(255,255,255,.65);
+    }
+
+    .strip {
+      background: var(--charcoal);
+      color: var(--white);
+    }
+    .strip-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      width: min(100%, var(--max));
+      margin: 0 auto;
+    }
+    .strip-item {
+      padding: 28px var(--gutter);
+      text-align: center;
+      border-left: 1px solid rgba(255,255,255,.08);
+    }
+    .strip-item:first-child { border-left: 0; }
+    .strip-num {
+      font-family: var(--serif);
+      font-synthesis: none;
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      font-weight: 600;
+      color: var(--white);
+      display: block; line-height: 1;
+    }
+    .strip-label { display: block; margin-top: 8px; font-size: 0.86rem; color: rgba(255,255,255,.7); font-weight: 300; }
+
+    section, #lokacija { scroll-margin-top: calc(var(--demo) + var(--header) + 28px); }
+    section { padding: clamp(64px, 9vw, 110px) 0; }
+    .section-kicker {
+      font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase;
+      font-weight: 500; color: var(--red); margin: 0 0 10px;
+    }
+    .section-title {
+      font-size: clamp(2rem, 4.5vw, 3.25rem);
+      margin: 0 0 12px;
+    }
+    .section-lead { margin: 0 0 36px; color: var(--muted); max-width: 46ch; font-weight: 300; }
+
+    /* Flip-book menu — spiral at top, pages flip upward */
+    .meni-section { background: var(--paper); }
+    .flipbook {
+      --bind: 48px;
+      position: relative;
+      width: min(100%, 700px);
+      margin: 0 auto;
+      padding-top: 18px;
+    }
+    .flipbook__spiral {
+      position: absolute;
+      top: 0;
+      left: 0; right: 0;
+      z-index: 30;
+      height: 40px;
+      display: flex;
+      justify-content: space-evenly;
+      align-items: flex-start;
+      padding: 0 36px;
+      pointer-events: none;
+    }
+    .ring {
+      width: 16px;
+      height: 32px;
+      border-radius: 8px / 13px;
+      border: 2.5px solid #7C8188;
+      background: linear-gradient(180deg, #E8EBEE 0%, #A8ADB4 42%, #5E636A 58%, #D5D8DC 100%);
+      box-shadow:
+        1px 1px 0 rgba(255,255,255,.55),
+        inset 0 1px 1px rgba(255,255,255,.45),
+        0 2px 3px rgba(0,0,0,.28);
+    }
+    .flipbook__stage {
+      position: relative;
+      height: 600px;
+      overflow: hidden;
+      perspective: 2000px;
+      perspective-origin: 50% 0%;
+      transform-style: preserve-3d;
+    }
+    .flip-page {
+      position: absolute;
+      inset: 0;
+      transform-origin: 50% 0%;
+      transform-style: preserve-3d;
+      transition: transform 0.9s cubic-bezier(0.22, 0.61, 0.36, 1), opacity 0.35s linear 0.45s;
+      z-index: 1;
+      will-change: transform;
+    }
+    .flip-page:nth-child(1) { z-index: 8; }
+    .flip-page:nth-child(2) { z-index: 7; }
+    .flip-page:nth-child(3) { z-index: 6; }
+    .flip-page:nth-child(4) { z-index: 5; }
+    .flip-page.is-flipped {
+      transform: rotateX(-105deg);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 12;
+    }
+    .flip-page.is-flipped.is-settled { z-index: 1; }
+    .flip-page__front,
+    .flip-page__back {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 0 0 10px 10px;
+    }
+    .flip-page__back {
+      transform: rotateX(180deg);
+      background:
+        linear-gradient(180deg, #2A2320, #1C1614);
+    }
+    .flip-page__front {
+      background:
+        linear-gradient(180deg, #FAFAFB 0%, #FFFFFF 18%);
+      box-shadow:
+        0 18px 40px rgba(28, 22, 20, 0.16),
+        0 0 0 1px rgba(28, 22, 20, 0.08);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      padding: 0 0 18px;
+    }
+    .page-bind {
+      height: var(--bind);
+      flex: 0 0 var(--bind);
+      position: relative;
+      background: repeating-linear-gradient(90deg, transparent, transparent 11px, rgba(28,22,20,.03) 11px, rgba(28,22,20,.03) 12px);
+    }
+    .page-holes {
+      position: absolute;
+      left: 0; right: 0; top: 11px;
+      display: flex;
+      justify-content: space-evenly;
+      padding: 0 36px;
+    }
+    .hole {
+      width: 14px; height: 14px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #4a4441, #1C1614 70%);
+      box-shadow: inset 0 1px 2px rgba(0,0,0,.45), 0 0 0 2px #fff;
+    }
+    .page-body {
+      flex: 1;
+      padding: 6px 28px 8px;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+    .page-head {
+      display: flex; align-items: baseline; justify-content: space-between;
+      gap: 12px;
+      border-bottom: 2px solid var(--red);
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+    }
+    .page-title { font-size: clamp(1.7rem, 3vw, 2.15rem); margin: 0; }
+    .page-index { font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+    .menu-list { list-style: none; margin: 0; padding: 0; }
+    .menu-list li {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 0 14px;
+      padding: 9px 0;
+      border-bottom: 1px dotted var(--line-strong);
+      align-items: baseline;
+    }
+    .menu-name { font-weight: 500; }
+    .menu-desc {
+      grid-column: 1 / -1;
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-weight: 300;
+      margin-top: -2px;
+    }
+    .menu-price {
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      color: var(--charcoal);
+      white-space: nowrap;
+    }
+    .page-note {
+      margin: auto 0 0;
+      padding-top: 14px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 300;
+    }
+    .mix-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin: 0 0 14px;
+    }
+    .mix-grid figure { margin: 0; min-width: 0; }
+    .frame {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      max-width: 100%;
+      background: var(--charcoal-soft);
+    }
+    .frame--4x3 { aspect-ratio: 4 / 3; }
+    .frame--16x9 { aspect-ratio: 16 / 9; }
+    .frame--map { aspect-ratio: 4 / 3; background: #e8e8e9; }
+    .frame img,
+    .frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      display: block;
+    }
+    .frame img { object-fit: cover; object-position: center; }
+    .mix-grid .frame { border-radius: 2px; }
+    .mix-cap {
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 6px 0 0;
+      text-align: center;
+    }
+
+    .flipbook__nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .flip-btn {
+      width: 46px; height: 46px;
+      border: 1px solid var(--line-strong);
+      background: var(--white);
+      color: var(--charcoal);
+      cursor: pointer;
+      display: grid; place-items: center;
+      padding: 0;
+      transition: background .2s ease, border-color .2s ease, color .2s ease;
+    }
+    .flip-btn:hover:not(:disabled) { background: var(--red); color: var(--white); border-color: var(--red); }
+    .flip-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+    .flip-btn svg { width: 20px; height: 20px; }
+    .flip-status {
+      flex: 1;
+      text-align: center;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .flip-hint {
+      text-align: center;
+      margin: 12px 0 0;
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 300;
+    }
+
+    .riba {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(28px, 5vw, 72px);
+      align-items: center;
+    }
+    .caption {
+      display: flex; justify-content: space-between; gap: 12px;
+      font-size: 0.78rem; color: var(--muted); margin-top: 8px;
+    }
+
+    .dostava {
+      background: var(--charcoal);
+      color: var(--white);
+      text-align: center;
+    }
+    .dostava .section-kicker { color: #fff; }
+    .dostava .section-title { color: var(--white); }
+    .dostava .section-lead { color: rgba(255,255,255,.72); margin-left: auto; margin-right: auto; }
+    .dostava-actions { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+    .dostava-phone {
+      color: rgba(255,255,255,.8);
+      text-decoration: none;
+      letter-spacing: 0.06em;
+      font-size: 0.95rem;
+    }
+    .dostava-phone:hover { color: #fff; }
+
+    .place-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: clamp(28px, 5vw, 64px);
+      align-items: start;
+    }
+    .hours { list-style: none; margin: 0; padding: 0; }
+    .hours li {
+      display: flex; justify-content: space-between; gap: 16px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 1rem;
+    }
+    .hours li span:last-child { font-variant-numeric: tabular-nums; font-weight: 500; }
+    .addr { margin: 22px 0 0; color: var(--muted); font-weight: 300; }
+    .addr a { color: var(--red); text-decoration: none; border-bottom: 1px solid rgba(200,16,46,.35); }
+
+    .site-footer {
+      background: var(--charcoal);
+      color: rgba(255,255,255,.78);
+      padding: 48px 0 36px;
+      font-size: 0.92rem;
+    }
+    .footer-inner {
+      width: min(100%, var(--max));
+      margin: 0 auto;
+      padding: 0 var(--gutter);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px 40px;
+    }
+    .site-footer a { color: #fff; text-decoration: none; border-bottom: 1px solid rgba(200,16,46,.7); }
+    .site-footer .logo-name { color: #fff; }
+
+    .ig-float {
+      position: fixed;
+      right: 18px; bottom: 18px;
+      z-index: 45;
+      display: flex; align-items: center; gap: 10px;
+      text-decoration: none;
+      max-width: calc(100% - 24px);
+    }
+    .ig-float-label {
+      font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--charcoal); background: var(--white);
+      border: 1px solid var(--line);
+      padding: 6px 10px; white-space: nowrap;
+    }
+    .ig-float-btn {
+      width: 44px; height: 44px; flex: 0 0 auto;
+      border-radius: 50%;
+      background: var(--red); color: var(--white);
+      display: grid; place-items: center;
+      box-shadow: 0 8px 22px rgba(200, 16, 46, .28);
+      transition: background .25s ease, transform .25s ease;
+    }
+    .ig-float-btn svg { width: 18px; height: 18px; max-width: 18px; }
+    .ig-float:hover .ig-float-btn, .ig-float:focus-visible .ig-float-btn {
+      background: var(--red-deep); transform: translateY(-1px);
+    }
+    .ig-float:focus-visible { outline: none; }
+    .ig-float:focus-visible .ig-float-btn { outline: 2px solid #fff; outline-offset: 3px; }
+
+    .js .rv { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s ease; }
+    .rv.in, .js .rv.in { opacity: 1; transform: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .js .rv { opacity: 1; transform: none; transition: none; }
+      .ig-float-btn, .btn, .site-header, .flip-page { transition: none !important; }
+      .flip-page.is-flipped { transform: none; opacity: 0; visibility: hidden; }
+    }
+
+    @media (max-width: 860px) {
+      .strip-grid, .riba, .place-grid { grid-template-columns: minmax(0, 1fr); }
+      .nav-toggle { display: inline-block; }
+      .site-nav {
+        display: none;
+        position: absolute;
+        left: 0; right: 0; top: 100%;
+        flex-direction: column; align-items: flex-start;
+        gap: 0;
+        background: var(--white);
+        border-bottom: 1px solid var(--line);
+        padding: 8px var(--gutter) 18px;
+      }
+      .site-header.is-open .site-nav { display: flex; }
+      .site-nav a { padding: 10px 0; width: 100%; }
+      .header-inner .btn-red { padding: 0.55em 0.9em; font-size: 0.9rem; }
+      .mix-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .flipbook { padding-bottom: 8px; }
+      .flipbook__nav { margin-bottom: 64px; }
+      .flipbook__stage { height: 520px; }
+      .page-body { padding: 4px 18px 6px; }
+      .menu-list li { padding: 8px 0; }
+      .strip-grid { grid-template-columns: 1fr; }
+      .strip-item { border-left: 0; border-top: 1px solid rgba(255,255,255,.08); padding: 18px var(--gutter); }
+      .strip-item:first-child { border-top: 0; }
+      .ig-float { right: 12px; bottom: 12px; }
+      .ig-float-label { display: none; }
+      .hero-content { padding: 64px var(--gutter) 56px; }
+    }
+    @media (max-width: 420px) {
+      .logo-tag { display: none; }
+      .flipbook__stage { height: 540px; }
+      .mix-grid { gap: 6px; }
+    }
+  </style>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+  <div class="demo-bar">Predlog sajta · <a href="https://webglowstudio.github.io/Webglowstudioportfolio/">WebGlow Studio</a> · slike su ilustrativne</div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#sadrzaj">
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <circle cx="32" cy="32" r="32" fill="#C8102E"/>
+          <path fill="#fff" d="M18.5 37.2c0-1.8 1.4-3.2 3.2-3.2h20.6c1.8 0 3.2 1.4 3.2 3.2v4.1H18.5v-4.1z"/>
+          <path fill="#fff" d="M21.2 34c-.3-9.2 5.2-15.4 10.8-15.4 2.4 0 4.4 1.2 5.8 3.1 1.2-1.4 3-2.2 5-2.2 4.8 0 7.2 4.2 7.2 8.6 0 2.4-.8 5.1-3 5.9H21.2z"/>
+          <rect x="20.5" y="40.6" width="23" height="3.2" rx="0.6" fill="#fff"/>
+        </svg>
+        <span class="logo-text">
+          <span class="logo-name">Joca-Aki</span>
+          <span class="logo-tag">Ćevabdžinica</span>
+        </span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Glavna navigacija">
+        <a href="#meni">Meni</a>
+        <a href="#riba">Riba i posno</a>
+        <a href="#dostava">Dostava</a>
+        <a href="#radno-vreme">Radno vreme</a>
+        <a href="#lokacija">Lokacija</a>
+      </nav>
+      <a class="btn btn-red" href="https://ig.me/m/jocaakiplus">Poruči</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Meni">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="sadrzaj">
+    <section class="hero" aria-label="Uvod">
+      <div class="hero-frame">
+        <img src="img/hero.webp" alt="Ilustrativna fotografija mesa sa roštilja" width="1600" height="1000">
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">Ilindenska · Kragujevac</p>
+        <h1 class="hero-title">15 godina tradicije</h1>
+        <p class="hero-lead">Roštilj, mix plateovi i dostava iz ćevabdžinice Joca Aki, u Erdogliji i Bagremaru.</p>
+        <div class="hero-actions">
+          <a class="btn btn-red" href="#meni">Pogledajte meni</a>
+          <a class="btn btn-ghost" href="#dostava">Poručite dostavu</a>
+        </div>
+        <p class="fine-hero">Slike su ilustrativne.</p>
+      </div>
+    </section>
+
+    <div class="strip" aria-hidden="true">
+      <div class="strip-grid">
+        <div class="strip-item"><span class="strip-num">15</span><span class="strip-label">godina na roštilju</span></div>
+        <div class="strip-item"><span class="strip-num">4,1</span><span class="strip-label">ocena na Google-u</span></div>
+        <div class="strip-item"><span class="strip-num">Kućna</span><span class="strip-label">dostava u Kragujevcu</span></div>
+      </div>
+    </div>
+
+    <section class="meni-section" id="meni">
+      <div class="wrap rv">
+        <p class="section-kicker">Meni</p>
+        <h2 class="section-title">Šta ide sa roštilja</h2>
+        <p class="section-lead">Listajte meni nagore, kao kalendar na zidu. Stavke su izmišljene, a cene su okvirne i služe kao primer.</p>
+
+        <div class="flipbook" data-flipbook role="region" aria-roledescription="listajući meni" aria-label="Meni, strana 1 od 4, Roštilj">
+          <div class="flipbook__spiral" aria-hidden="true">
+            <span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span>
+            <span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span>
+            <span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span>
+            <span class="ring"></span>
+          </div>
+          <div class="flipbook__stage">
+            <article class="flip-page is-current" data-title="Roštilj">
+              <div class="flip-page__front">
+                <div class="page-bind"><div class="page-holes"><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span></div></div>
+                <div class="page-body">
+                  <div class="page-head">
+                    <h3 class="page-title">Roštilj</h3>
+                    <span class="page-index">Strana 1</span>
+                  </div>
+                  <ul class="menu-list">
+                    <li><span class="menu-name">Ćevapi u kajmaku, 10 kom</span><span class="menu-price">720 RSD</span><span class="menu-desc">Uz luk i toplu lepinju</span></li>
+                    <li><span class="menu-name">Pljeskavica sa sirom</span><span class="menu-price">840 RSD</span><span class="menu-desc">Punjena, sirene se topi na žaru</span></li>
+                    <li><span class="menu-name">Goveđi ražnjići</span><span class="menu-price">910 RSD</span><span class="menu-desc">Komadi govedine, sporije pečeni</span></li>
+                    <li><span class="menu-name">Svinjska vešalica u prelivu</span><span class="menu-price">880 RSD</span></li>
+                    <li><span class="menu-name">Pileća krilca sa žara</span><span class="menu-price">690 RSD</span></li>
+                    <li><span class="menu-name">Kobasica sa urnebesom</span><span class="menu-price">760 RSD</span></li>
+                    <li><span class="menu-name">Rebarca, sporije pečena</span><span class="menu-price">1.050 RSD</span></li>
+                    <li><span class="menu-name">Uštipci uz roštilj</span><span class="menu-price">320 RSD</span></li>
+                  </ul>
+                  <p class="page-note">Cene su okvirne i služe kao primer. Slike su ilustrativne.</p>
+                </div>
+              </div>
+              <div class="flip-page__back" aria-hidden="true"></div>
+            </article>
+
+            <article class="flip-page" data-title="Mix plate">
+              <div class="flip-page__front">
+                <div class="page-bind"><div class="page-holes"><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span></div></div>
+                <div class="page-body">
+                  <div class="page-head">
+                    <h3 class="page-title">Mix plate</h3>
+                    <span class="page-index">Strana 2</span>
+                  </div>
+                  <div class="mix-grid">
+                    <figure>
+                      <div class="frame frame--4x3"><img src="img/mix1.webp" alt="Ilustrativna fotografija mix plate porcije" width="1000" height="750"></div>
+                      <figcaption class="mix-cap">Za jednog</figcaption>
+                    </figure>
+                    <figure>
+                      <div class="frame frame--4x3"><img src="img/mix2.webp" alt="Ilustrativna fotografija mešanog mesa sa roštilja" width="1000" height="750"></div>
+                      <figcaption class="mix-cap">Za dvoje</figcaption>
+                    </figure>
+                    <figure>
+                      <div class="frame frame--4x3"><img src="img/gala.webp" alt="Ilustrativna fotografija velikog tanjira sa roštilja" width="1000" height="750"></div>
+                      <figcaption class="mix-cap">Porodični</figcaption>
+                    </figure>
+                  </div>
+                  <ul class="menu-list">
+                    <li><span class="menu-name">Tanjir „Za jednog“</span><span class="menu-price">1.190 RSD</span><span class="menu-desc">Ćevapi, pljeskavica i lepinja</span></li>
+                    <li><span class="menu-name">Tanjir „Za dvoje“</span><span class="menu-price">2.150 RSD</span><span class="menu-desc">Govedina, vešalica, kobasica i kajmak</span></li>
+                    <li><span class="menu-name">Porodični tanjir</span><span class="menu-price">3.490 RSD</span><span class="menu-desc">Mešano meso sa žara i prilozi za sto</span></li>
+                  </ul>
+                  <p class="page-note">Cene su okvirne i služe kao primer. Slike su ilustrativne.</p>
+                </div>
+              </div>
+              <div class="flip-page__back" aria-hidden="true"></div>
+            </article>
+
+            <article class="flip-page" data-title="Riba i posno">
+              <div class="flip-page__front">
+                <div class="page-bind"><div class="page-holes"><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span></div></div>
+                <div class="page-body">
+                  <div class="page-head">
+                    <h3 class="page-title">Riba i posno</h3>
+                    <span class="page-index">Strana 3</span>
+                  </div>
+                  <ul class="menu-list">
+                    <li><span class="menu-name">Filet sa žara, uz limun</span><span class="menu-price">1.150 RSD</span><span class="menu-desc">Riba dana, salata uz porciju</span></li>
+                    <li><span class="menu-name">Pastrmka u koricama začina</span><span class="menu-price">1.220 RSD</span></li>
+                    <li><span class="menu-name">Pržene ribice, porcija</span><span class="menu-price">740 RSD</span></li>
+                    <li><span class="menu-name">Posni prebranac</span><span class="menu-price">520 RSD</span></li>
+                    <li><span class="menu-name">Povrće sa žara i ajvar</span><span class="menu-price">480 RSD</span></li>
+                    <li><span class="menu-name">Posna pljeskavica od povrća</span><span class="menu-price">610 RSD</span><span class="menu-desc">Sa sirom ili bez, po želji</span></li>
+                    <li><span class="menu-name">Posni sendvič sa sirom</span><span class="menu-price">390 RSD</span></li>
+                  </ul>
+                  <p class="page-note">Cene su okvirne i služe kao primer. Slike su ilustrativne.</p>
+                </div>
+              </div>
+              <div class="flip-page__back" aria-hidden="true"></div>
+            </article>
+
+            <article class="flip-page" data-title="Sendviči i prilozi">
+              <div class="flip-page__front">
+                <div class="page-bind"><div class="page-holes"><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span></div></div>
+                <div class="page-body">
+                  <div class="page-head">
+                    <h3 class="page-title">Sendviči i prilozi</h3>
+                    <span class="page-index">Strana 4</span>
+                  </div>
+                  <ul class="menu-list">
+                    <li><span class="menu-name">Topli sendvič, govedina i sir</span><span class="menu-price">490 RSD</span></li>
+                    <li><span class="menu-name">Sendvič sa pljeskavicom</span><span class="menu-price">540 RSD</span></li>
+                    <li><span class="menu-name">Lepinja, kajmak i urnebes</span><span class="menu-price">300 RSD</span></li>
+                    <li><span class="menu-name">Pomfrit iz tiganja</span><span class="menu-price">240 RSD</span></li>
+                    <li><span class="menu-name">Domaći prilozi</span><span class="menu-price">170 RSD</span><span class="menu-desc">Kajmak, ajvar ili urnebes</span></li>
+                    <li><span class="menu-name">Salata od kupusa i cvekle</span><span class="menu-price">280 RSD</span></li>
+                    <li><span class="menu-name">Topla lepinja</span><span class="menu-price">90 RSD</span></li>
+                  </ul>
+                  <p class="page-note">Cene su okvirne i služe kao primer. Slike su ilustrativne.</p>
+                </div>
+              </div>
+              <div class="flip-page__back" aria-hidden="true"></div>
+            </article>
+          </div>
+
+          <div class="flipbook__nav">
+            <button class="flip-btn" type="button" data-flip-prev aria-label="Prethodna strana, nadole">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <p class="flip-status" data-flip-status>Roštilj · 1 / 4</p>
+            <button class="flip-btn" type="button" data-flip-next aria-label="Sledeća strana, nagore">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
+            </button>
+          </div>
+          <p class="flip-hint">Prevucite nagore ili dodirnite stranu da je prelistate. Strelice gore i dole takođe rade.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="riba">
+      <div class="wrap riba rv">
+        <div>
+          <p class="section-kicker">Riba i posna trpeza</p>
+          <h2 class="section-title">I za posne dane</h2>
+          <p class="section-lead">Uz roštilj ide i riba sa žara, kao i posna trpeza od povrća, prebranca i posnih pljeskavica, da za sto može svako.</p>
+          <p><a class="btn btn-red" href="#meni" data-open-page="2">Otvorite tu stranu u meniju</a></p>
+        </div>
+        <figure>
+          <div class="frame frame--4x3">
+            <img src="img/fish.webp" alt="Ilustrativna fotografija ribe sa žara" width="1000" height="750">
+          </div>
+          <figcaption class="caption"><span>Riba sa žara</span><span>Slike su ilustrativne</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="dostava" id="dostava">
+      <div class="wrap rv">
+        <p class="section-kicker">Dostava</p>
+        <h2 class="section-title">Jednim klikom do roštilja</h2>
+        <p class="section-lead">Poručite za kuću ili preuzmite u Ilindenskoj. Javite se u poruci, a mi spremamo dok je još toplo.</p>
+        <div class="dostava-actions">
+          <a class="btn btn-red btn-xl" href="https://ig.me/m/jocaakiplus">Poruči</a>
+          <a class="dostava-phone" href="tel:+381000000000">ili pozovite +381 00 000 0000</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="radno-vreme">
+      <div class="wrap place-grid rv">
+        <div>
+          <p class="section-kicker">Radno vreme</p>
+          <h2 class="section-title">Kad smo tu</h2>
+          <ul class="hours">
+            <li><span>Ponedeljak</span><span>08:00 – 22:00</span></li>
+            <li><span>Utorak</span><span>08:00 – 00:30</span></li>
+            <li><span>Sreda – subota</span><span>08:00 – 22:00</span></li>
+            <li><span>Nedelja</span><span>11:00 – 20:00</span></li>
+          </ul>
+          <p class="addr" id="lokacija">
+            Ilindenska bb, Erdoglija / Bagremar<br>
+            34000 Kragujevac<br>
+            <a href="tel:+381000000000">+381 00 000 0000</a>
+          </p>
+        </div>
+        <figure>
+          <div class="frame frame--map">
+            <iframe title="Mapa, Ilindenska ulica u Kragujevcu" src="https://maps.google.com/maps?q=Ilindenska%20bb%2C%20Kragujevac&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <figcaption class="caption"><span>Ilindenska, Kragujevac</span><span>Joca Aki</span></figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="logo-name">Joca-Aki</div>
+        <p>Ćevabdžinica · Ilindenska bb, Kragujevac</p>
+      </div>
+      <p>Predlog sajta izradio <a href="https://webglowstudio.github.io/Webglowstudioportfolio/">WebGlow Studio</a>. Slike su ilustrativne, stavke u meniju su izmišljene, a cene su okvirne i služe kao primer.</p>
+    </div>
+  </footer>
+
+  <a class="ig-float" href="https://ig.me/m/jocaakiplus" aria-label="Četujte sa nama na Instagramu">
+    <span class="ig-float-label">Četujte sa nama</span>
+    <span class="ig-float-btn">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM17.5 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+    </span>
+  </a>
+
+  <script>
+    (function () {
+      var header = document.getElementById("site-header");
+      var toggle = header.querySelector(".nav-toggle");
+      var nav = document.getElementById("site-nav");
+      window.addEventListener("scroll", function () {
+        header.classList.toggle("is-scrolled", window.scrollY > 8);
+      }, { passive: true });
+      toggle.addEventListener("click", function () {
+        var open = header.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      nav.querySelectorAll("a").forEach(function (a) {
+        a.addEventListener("click", function () {
+          header.classList.remove("is-open");
+          toggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      var reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+      if (!reduced.matches) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) { if (e.isIntersecting) e.target.classList.add("in"); });
+        }, { threshold: 0.12 });
+        document.querySelectorAll(".rv").forEach(function (el) { io.observe(el); });
+      } else {
+        document.querySelectorAll(".rv").forEach(function (el) { el.classList.add("in"); });
+      }
+
+      var book = document.querySelector("[data-flipbook]");
+      if (!book) return;
+      var pages = Array.prototype.slice.call(book.querySelectorAll(".flip-page"));
+      var status = book.querySelector("[data-flip-status]");
+      var prevBtn = book.querySelector("[data-flip-prev]");
+      var nextBtn = book.querySelector("[data-flip-next]");
+      var stage = book.querySelector(".flipbook__stage");
+      var i = 0;
+      var busy = false;
+
+      function setUI() {
+        prevBtn.disabled = i === 0;
+        nextBtn.disabled = i === pages.length - 1;
+        var title = pages[i].getAttribute("data-title") || "";
+        status.textContent = title + " · " + (i + 1) + " / " + pages.length;
+        book.setAttribute("aria-label", "Meni, strana " + (i + 1) + " od " + pages.length + ", " + title);
+      }
+
+      function apply(index, animate) {
+        i = Math.max(0, Math.min(pages.length - 1, index));
+        pages.forEach(function (p, idx) {
+          p.classList.toggle("is-current", idx === i);
+          p.classList.toggle("is-flipped", idx < i);
+          if (idx < i && !animate) p.classList.add("is-settled");
+          if (idx >= i) p.classList.remove("is-settled");
+        });
+        setUI();
+      }
+
+      function go(dir) {
+        var next = i + dir;
+        if (busy || next < 0 || next >= pages.length) return;
+        if (reduced.matches) {
+          apply(next, false);
+          return;
+        }
+        busy = true;
+        var leaving = dir === 1 ? pages[i] : pages[next];
+        if (dir === 1) {
+          leaving.classList.add("is-flipped");
+        } else {
+          pages[i].classList.remove("is-current");
+          leaving.classList.remove("is-settled");
+          leaving.classList.remove("is-flipped");
+        }
+        var settled = false;
+        function done(e) {
+          if (settled) return;
+          if (e && e.target !== leaving) return;
+          if (e && e.propertyName && e.propertyName !== "transform") return;
+          settled = true;
+          leaving.removeEventListener("transitionend", done);
+          if (dir === 1) leaving.classList.add("is-settled");
+          i = next;
+          pages[i].classList.add("is-current");
+          busy = false;
+          setUI();
+        }
+        leaving.addEventListener("transitionend", done);
+        setTimeout(done, 1050);
+      }
+
+      prevBtn.addEventListener("click", function () { go(-1); });
+      nextBtn.addEventListener("click", function () { go(1); });
+
+      stage.addEventListener("click", function (e) {
+        if (e.target.closest("a, button")) return;
+        go(1);
+      });
+
+      book.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowUp" || e.key === "ArrowRight") { e.preventDefault(); go(1); }
+        if (e.key === "ArrowDown" || e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+      });
+      book.setAttribute("tabindex", "0");
+
+      var startY = null;
+      var startX = null;
+      stage.addEventListener("touchstart", function (e) {
+        if (!e.changedTouches[0]) return;
+        startY = e.changedTouches[0].clientY;
+        startX = e.changedTouches[0].clientX;
+      }, { passive: true });
+      stage.addEventListener("touchend", function (e) {
+        if (startY == null || !e.changedTouches[0]) return;
+        var dy = e.changedTouches[0].clientY - startY;
+        var dx = e.changedTouches[0].clientX - startX;
+        startY = startX = null;
+        if (Math.abs(dy) < 46 || Math.abs(dy) < Math.abs(dx)) return;
+        if (dy < 0) go(1);
+        else go(-1);
+      }, { passive: true });
+
+      document.querySelectorAll("[data-open-page]").forEach(function (el) {
+        el.addEventListener("click", function () {
+          var n = parseInt(el.getAttribute("data-open-page"), 10);
+          if (isNaN(n)) return;
+          apply(n, false);
+        });
+      });
+
+      apply(0, false);
+    })();
+  </script>
+</body>
+</html>
