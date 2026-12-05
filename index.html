@@ -34,6 +34,10 @@
       --red: #C8102E;
       --red-deep: #8E0B20;
       --red-hot: #E31B3C;
+      --gold: #F2B705;
+      --gold-deep: #8A6A08;
+      --herb: #2E8B3E;
+      --herb-deep: #1F6B2C;
       --white: #FFFFFF;
       --paper: #F5F5F6;
       --charcoal: #1C1614;
@@ -92,7 +96,7 @@
       font-size: 0.75rem; letter-spacing: 0.06em; font-weight: 400;
       text-align: center; padding: 0 12px;
     }
-    .demo-bar a { color: #fff; text-decoration: none; border-bottom: 1px solid rgba(200, 16, 46, 0.85); }
+    .demo-bar a { color: #fff; text-decoration: none; border-bottom: 1px solid var(--gold); }
     .demo-bar a:hover { border-bottom-color: #fff; }
 
     .wrap { width: min(100%, var(--max)); margin: 0 auto; padding: 0 var(--gutter); }
@@ -106,6 +110,12 @@
       transition: border-color .3s ease, background .3s ease;
     }
     .site-header.is-scrolled { border-bottom-color: var(--line); }
+    .site-header::after {
+      content: "";
+      display: block;
+      height: 2px;
+      background: var(--gold);
+    }
     .header-inner {
       width: min(100%, var(--max));
       margin: 0 auto;
@@ -140,7 +150,7 @@
       padding: 0.72em 1.35em;
       box-shadow: 0 8px 20px rgba(200, 16, 46, 0.22);
     }
-    .btn-red:hover { background: var(--red-deep); transform: translateY(-1px); }
+    .btn-red:hover { background: var(--red-deep); transform: translateY(-1px); box-shadow: 0 8px 20px rgba(200, 16, 46, 0.22), 0 0 0 2px var(--gold); }
     .btn-ghost {
       background: transparent; color: var(--white);
       border: 1px solid rgba(255,255,255,.45);
@@ -212,7 +222,7 @@
       content: "";
       display: block;
       width: 72px; height: 3px;
-      background: var(--red);
+      background: linear-gradient(90deg, var(--red) 0 70%, var(--gold) 70% 100%);
       margin: 18px 0 0;
     }
     .hero-lead {
@@ -262,6 +272,16 @@
       font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase;
       font-weight: 500; color: var(--red); margin: 0 0 10px;
     }
+    .section-kicker::before {
+      content: "";
+      display: inline-block;
+      width: 8px; height: 8px;
+      margin-right: 8px;
+      background: var(--gold);
+      vertical-align: 1px;
+    }
+    .dostava .section-kicker::before { background: var(--gold); }
+    .section-kicker:has(.leaf)::before { display: none; }
     .section-title {
       font-size: clamp(2rem, 4.5vw, 3.25rem);
       margin: 0 0 12px;
@@ -381,12 +401,12 @@
     .page-head {
       display: flex; align-items: baseline; justify-content: space-between;
       gap: 12px;
-      border-bottom: 2px solid var(--red);
+      border-bottom: 2px solid var(--gold);
       padding-bottom: 10px;
       margin-bottom: 16px;
     }
     .page-title { font-size: clamp(1.7rem, 3vw, 2.15rem); margin: 0; }
-    .page-index { font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+    .page-index { font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-deep); font-weight: 500; }
     .menu-list { list-style: none; margin: 0; padding: 0; }
     .menu-list li {
       display: grid;
@@ -407,8 +427,26 @@
     .menu-price {
       font-weight: 500;
       font-variant-numeric: tabular-nums;
-      color: var(--charcoal);
+      color: var(--gold-deep);
       white-space: nowrap;
+    }
+    .badge-posno {
+      display: inline-block;
+      margin-left: 8px;
+      padding: 1px 7px 0;
+      border: 1px solid var(--herb);
+      color: var(--herb-deep);
+      font-size: 0.62rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      vertical-align: 2px;
+    }
+    .leaf {
+      display: inline-block;
+      width: 0.85em; height: 0.85em;
+      margin-right: 0.35em;
+      vertical-align: -0.05em;
     }
     .page-note {
       margin: auto 0 0;
@@ -449,7 +487,7 @@
       font-size: 0.68rem;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: var(--muted);
+      color: var(--gold-deep);
       margin: 6px 0 0;
       text-align: center;
     }
@@ -471,7 +509,7 @@
       padding: 0;
       transition: background .2s ease, border-color .2s ease, color .2s ease;
     }
-    .flip-btn:hover:not(:disabled) { background: var(--red); color: var(--white); border-color: var(--red); }
+    .flip-btn:hover:not(:disabled) { background: var(--gold); color: var(--charcoal); border-color: var(--gold); }
     .flip-btn:disabled { opacity: 0.35; cursor: not-allowed; }
     .flip-btn svg { width: 20px; height: 20px; }
     .flip-status {
@@ -531,7 +569,7 @@
     }
     .hours li span:last-child { font-variant-numeric: tabular-nums; font-weight: 500; }
     .addr { margin: 22px 0 0; color: var(--muted); font-weight: 300; }
-    .addr a { color: var(--red); text-decoration: none; border-bottom: 1px solid rgba(200,16,46,.35); }
+    .addr a { color: var(--red); text-decoration: none; border-bottom: 1px solid var(--gold); }
 
     .site-footer {
       background: var(--charcoal);
@@ -762,17 +800,17 @@
                 <div class="page-bind"><div class="page-holes"><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span></div></div>
                 <div class="page-body">
                   <div class="page-head">
-                    <h3 class="page-title">Riba i posno</h3>
+                    <h3 class="page-title"><svg class="leaf" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="#2E8B3E" d="M13.8 2.2c-3.2.2-6.4 1.6-8.2 3.8C4 8 3.4 10.4 4 12.4c2 .4 4.4-.2 6.4-1.8 2.2-1.8 3.6-5 3.8-8.2-.1 0-.3-.2-.4-.2zM6.2 13.4c-.6.6-1.8 1.2-3.2 1.4.2-1.4.8-2.6 1.4-3.2 1.2.2 2 .8 1.8 1.8z"/></svg>Riba i posno</h3>
                     <span class="page-index">Strana 3</span>
                   </div>
                   <ul class="menu-list">
                     <li><span class="menu-name">Filet sa žara, uz limun</span><span class="menu-price">1.150 RSD</span><span class="menu-desc">Riba dana, salata uz porciju</span></li>
                     <li><span class="menu-name">Pastrmka u koricama začina</span><span class="menu-price">1.220 RSD</span></li>
                     <li><span class="menu-name">Pržene ribice, porcija</span><span class="menu-price">740 RSD</span></li>
-                    <li><span class="menu-name">Posni prebranac</span><span class="menu-price">520 RSD</span></li>
-                    <li><span class="menu-name">Povrće sa žara i ajvar</span><span class="menu-price">480 RSD</span></li>
-                    <li><span class="menu-name">Posna pljeskavica od povrća</span><span class="menu-price">610 RSD</span><span class="menu-desc">Sa sirom ili bez, po želji</span></li>
-                    <li><span class="menu-name">Posni sendvič sa sirom</span><span class="menu-price">390 RSD</span></li>
+                    <li><span class="menu-name">Posni prebranac <span class="badge-posno">Posno</span></span><span class="menu-price">520 RSD</span></li>
+                    <li><span class="menu-name">Povrće sa žara i ajvar <span class="badge-posno">Posno</span></span><span class="menu-price">480 RSD</span></li>
+                    <li><span class="menu-name">Posna pljeskavica od povrća <span class="badge-posno">Posno</span></span><span class="menu-price">610 RSD</span><span class="menu-desc">Sa sirom ili bez, po želji</span></li>
+                    <li><span class="menu-name">Posni sendvič sa sirom <span class="badge-posno">Posno</span></span><span class="menu-price">390 RSD</span></li>
                   </ul>
                   <p class="page-note">Cene su okvirne i služe kao primer. Slike su ilustrativne.</p>
                 </div>
@@ -821,7 +859,7 @@
     <section id="riba">
       <div class="wrap riba rv">
         <div>
-          <p class="section-kicker">Riba i posna trpeza</p>
+          <p class="section-kicker"><svg class="leaf" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="#2E8B3E" d="M13.8 2.2c-3.2.2-6.4 1.6-8.2 3.8C4 8 3.4 10.4 4 12.4c2 .4 4.4-.2 6.4-1.8 2.2-1.8 3.6-5 3.8-8.2-.1 0-.3-.2-.4-.2zM6.2 13.4c-.6.6-1.8 1.2-3.2 1.4.2-1.4.8-2.6 1.4-3.2 1.2.2 2 .8 1.8 1.8z"/></svg>Riba i posna trpeza</p>
           <h2 class="section-title">I za posne dane</h2>
           <p class="section-lead">Uz roštilj ide i riba sa žara, kao i posna trpeza od povrća, prebranca i posnih pljeskavica, da za sto može svako.</p>
           <p><a class="btn btn-red" href="#meni" data-open-page="2">Otvorite tu stranu u meniju</a></p>
